@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Spice & Tea Exchange | Accessible Carousel</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>The Spice & Tea Exchange</h1>
+    </header>
+
+    <main>
+
+        <section class="carousel"
+                 aria-label="Holiday promotions"
+                 aria-roledescription="carousel">
+
+            <!-- Previous Arrow -->
+            <button type="button"
+                    class="carousel-arrow prev"
+                    id="prevBtn"
+                    aria-label="Previous promotional slide">
+                <span aria-hidden="true">&#10094;</span>
+            </button>
+
+            <!-- Promotional Slides -->
+            <div class="carousel-slides">
+
+                <!-- Slide 1: Gift Bundles -->
+                <div class="slide gift-bundles"
+                     role="group"
+                     aria-roledescription="slide"
+                     aria-label="1 of 4">
+
+                    <div class="slide-content">
+
+                        <p class="banner">
+                            Great Gifts, Even Better Savings
+                        </p>
+
+                        <h2>
+                            <span class="discount">20% OFF</span>
+                            <span class="offer">Select Gift Bundles</span>
+                        </h2>
+
+                        <a class="shop-button"
+                           href="https://www.spiceandtea.com/collections/gifts">
+                            Shop Gift Bundles
+                        </a>
+
+                        <p class="fine-print">
+                            Online &amp; in participating stores only.
+                            Inventory may vary. Offer valid until
+                            December 11th at 11:59 p.m. EST.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Slide 2: Stocking Stuffers -->
+                <div class="slide stocking-stuffers"
+                     role="group"
+                     aria-roledescription="slide"
+                     aria-label="2 of 4"
+                     hidden>
+
+                    <div class="slide-image">
+                        <img src="images/stocking-stuffers.webp"
+                             alt="Four spice grinders with red, yellow, green and blue caps.">
+                    </div>
+
+                    <div class="slide-content">
+
+                        <h2>Spice Up Their Stocking</h2>
+
+                        <p>Small Gift. Big Flavor.</p>
+
+                        <a class="shop-button"
+                           href="https://www.spiceandtea.com/collections/stocking-stuffers">
+                            Shop Stocking Stuffers
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Slide 3: Holiday Baking -->
+                <div class="slide holiday-baking"
+                     role="group"
+                     aria-roledescription="slide"
+                     aria-label="3 of 4"
+                     hidden>
+
+                    <div class="slide-image">
+                        <img src="images/holiday-baking.webp"
+                             alt="A tray of holiday cookies, baking spices and vanilla extract.">
+                    </div>
+
+                    <div class="slide-content">
+
+                        <h2>A Homemade Holiday Starts Here</h2>
+
+                        <p>
+                            Because every family has a secret
+                            ingredient. Find yours.
+                        </p>
+
+                        <a class="shop-button"
+                           href="https://www.spiceandtea.com/collections/baking">
+                            Shop Holiday Baking
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Slide 4: Cocoas -->
+                <div class="slide cocoas"
+                     role="group"
+                     aria-roledescription="slide"
+                     aria-label="4 of 4"
+                     hidden>
+
+                    <div class="slide-content">
+
+                        <h2>Sweet, Spiced &amp; Everything Cozy</h2>
+
+                        <a class="shop-button"
+                           href="https://www.spiceandtea.com/collections/hot-cocoa">
+                            Shop Cocoas
+                        </a>
+
+                    </div>
+
+                    <div class="slide-image">
+                        <img src="images/cocoas.webp"
+                             alt="Three red mugs of hot cocoa topped with whipped cream and festive toppings.">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Next Arrow -->
+            <button type="button"
+                    class="carousel-arrow next"
+                    id="nextBtn"
+                    aria-label="Next promotional slide">
+                <span aria-hidden="true">&#10095;</span>
+            </button>
+
+            <!-- Slide Position -->
+            <p id="slide-status"
+               class="slide-status"
+               aria-live="polite"
+               aria-atomic="true">
+                Slide 1 of 4
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

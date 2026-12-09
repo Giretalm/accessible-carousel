@@ -1,0 +1,352 @@
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #303d3b;
+}
+
+header {
+    padding: 25px 20px;
+    text-align: center;
+    border-bottom: 1px solid #dddddd;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(24px, 3vw, 32px);
+    font-weight: normal;
+    margin: 0;
+}
+
+main {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+/* CAROUSEL LAYOUT */
+
+.carousel {
+    position: relative;
+    width: 100%;
+}
+
+.carousel-slides {
+    width: 100%;
+}
+
+.slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 440px;
+    padding: 40px 65px;
+    gap: 20px;
+}
+
+/* Keep inactive slides hidden */
+.slide[hidden] {
+    display: none;
+}
+
+.slide-content {
+    flex: 1;
+    text-align: center;
+    min-width: 0;
+}
+
+.slide-content h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 72px);
+    line-height: 1.1;
+    font-weight: normal;
+    margin: 0 0 25px;
+}
+
+.slide-content p {
+    font-size: clamp(18px, 2.5vw, 32px);
+    line-height: 1.4;
+    font-weight: bold;
+}
+
+.slide-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.slide-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* SLIDE 1 - GIFT BUNDLES */
+
+.gift-bundles {
+    background-color: #f8f7ee;
+    color: #303d3b;
+}
+
+.gift-bundles .banner {
+    display: inline-block;
+    background-color: #426e70;
+    color: #ffffff;
+    padding: 12px 30px;
+    margin: 0 0 30px;
+    font-size: clamp(16px, 2.3vw, 26px);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.gift-bundles h2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.discount {
+    font-size: clamp(48px, 9vw, 120px);
+    font-weight: bold;
+}
+
+.offer {
+    color: #426e70;
+    font-size: clamp(30px, 5vw, 65px);
+    font-style: italic;
+    border-left: 2px solid #d5a45f;
+    padding-left: 30px;
+}
+
+.gift-bundles .fine-print {
+    font-size: 15px;
+    font-style: italic;
+    font-weight: normal;
+    margin: 20px 0 0;
+    }
+
+    .shop-button {
+    display: inline-block;
+    padding: 18px 35px;
+    margin: 10px 0;
+    background-color: #d5a45f;
+    color: #242424;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+.shop-button:hover {
+    background-color: #e6bd82;
+    text-decoration: underline;
+}
+
+
+/* SLIDE 2 - STOCKING STUFFERS */
+
+.stocking-stuffers {
+    background-color: #f3f2ee;
+    color: #303d3b;
+}
+
+.stocking-stuffers .slide-content h2 {
+    font-size: clamp(32px, 5vw, 70px);
+}
+
+.stocking-stuffers .shop-button {
+    background-color: #a34d30;
+    color: #ffffff;
+}
+
+.stocking-stuffers .shop-button:hover {
+    background-color: #843b24;
+}
+
+/* SLIDE 3 - HOLIDAY BAKING */
+
+.holiday-baking {
+    background-color: #326d68;
+    color: #ffffff;
+}
+
+.holiday-baking .slide-content h2 {
+    font-size: clamp(32px, 4.5vw, 65px);
+}
+
+.holiday-baking .slide-content p {
+    font-size: clamp(18px, 2.5vw, 28px);
+}
+
+/* SLIDE 4 - COCOAS */
+
+.cocoas {
+    background-color: #111111;
+    color: #fff8e7;
+    border: 5px double #d5a45f;
+}
+
+.cocoas .slide-content h2 {
+    font-size: clamp(32px, 5vw, 72px);
+}
+
+.cocoas .shop-button {
+    background-color: #a34d30;
+    color: #ffffff;
+}
+
+.cocoas .shop-button:hover {
+    background-color: #843b24;
+}
+
+/* CAROUSEL ARROWS */
+
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+
+    width: 48px;
+    height: 56px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #ffffff;
+    color: #242424;
+    border: 1px solid #303d3b;
+    border-radius: 4px;
+
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.prev {
+    left: 8px;
+}
+
+.next {
+    right: 8px;
+}
+
+.carousel-arrow:hover {
+    background-color: #e4e4e4;
+}
+
+/* SLIDE POSITION */
+
+.slide-status {
+    text-align: center;
+    font-size: 16px;
+    padding: 15px;
+    margin: 0;
+    background-color: #f5f5f5;
+    color: #303d3b;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: 4px;
+    box-shadow: 0 0 0 4px #ffffff;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .slide {
+        flex-direction: column;
+        min-height: 400px;
+        padding: 30px 60px;
+        gap: 20px;
+    }
+
+    .slide-image {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .slide-content {
+        width: 100%;
+    }
+
+    .slide-content h2 {
+        font-size: 36px;
+    }
+
+    .slide-content p {
+        font-size: 20px;
+    }
+
+    .gift-bundles h2 {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .offer {
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .shop-button {
+        padding: 15px 20px;
+        font-size: 16px;
+    }
+
+    .carousel-arrow {
+        width: 44px;
+        height: 48px;
+        font-size: 26px;
+    }
+
+    .prev {
+        left: 5px;
+    }
+
+    .next {
+        right: 5px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .slide {
+        padding: 25px 55px;
+    }
+
+    .slide-content h2 {
+        font-size: 28px;
+    }
+
+    .slide-content p {
+        font-size: 18px;
+    }
+
+    .discount {
+        font-size: 48px;
+    }
+
+    .offer {
+        font-size: 30px;
+    }
+
+    .gift-bundles .banner {
+        font-size: 16px;
+        padding: 10px;
+    }
+}
+
+
